@@ -1,0 +1,118 @@
+/* FuelManagementForm.css */
+/* General container styling */
+.container {
+    max-width: 500px;
+    margin: 0 auto; /* Center align the container */
+    padding: 8px;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
+  }
+  
+  form {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .MantineTextInput-input, 
+  .MantineSelect-input {
+    width: 100%;
+    margin-bottom: 2px;
+  }
+  
+  .MantineButton-root {
+    width: 100%;
+    background-color: #007BFF;
+    color: #fff;
+  }
+  
+  .MantineButton-root:hover {
+    background-color: #0056b3;
+  }
+  
+  .MantineTitle-root {
+    color: #333;
+    margin-bottom: 5px;
+  }
+  
+  .MantineGrid-root {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  
+  .MantineGrid-col {
+    width: 100%; /* Override grid for small container */
+  }
+  
+  @media (min-width: 600px) {
+    .MantineGrid-col {
+      width: 50%; /* Apply grid on larger screens */
+    }
+  }
+  
+  /* Responsiveness */
+  
+  /* Mobile screens */
+  @media only screen and (max-width: 600px) {
+    .container {
+      padding: 20px;
+      margin-top: 20px;
+    }
+  
+    h1 {
+      font-size: 2rem;
+    }
+  
+    input, select {
+      padding: 12px;
+      font-size: 1rem;
+    }
+  
+    button {
+      font-size: 1rem;
+      padding: 12px;
+    }
+  }
+  
+  /* Tablet screens */
+  @media only screen and (min-width: 601px) and (max-width: 1024px) {
+    .container {
+      padding: 30px;
+    }
+  
+    h1 {
+      font-size: 2.2rem;
+    }
+  
+    input, select {
+      padding: 14px;
+      font-size: 1.05rem;
+    }
+  
+    button {
+      font-size: 1.05rem;
+      padding: 4px 10px;
+    }
+  }
+  
+  /* Laptops and desktops */
+  @media only screen and (min-width: 1025px) {
+    .container {
+      width: 50%;
+      margin: 0 auto;
+    }
+  
+    h1 {
+      font-size: 2.5rem;
+    }
+  
+    input, select {
+      font-size: 1.1rem;
+    }
+  
+    button {
+      font-size: 1.1rem;
+      padding: 15px 20px;
+    }
+  }

@@ -1,0 +1,308 @@
+.expandedtable {
+    background-color: white;
+  }
+  
+  .table {
+    overflow: scroll;
+  }
+  
+  [data-mantine-color-scheme='dark'] .expandedtable {
+    background-color: var(--mantine-color-dark-8);
+  }
+  
+  [data-mantine-color-scheme='dark'] .Table {
+    background-color: var(--mantine-color-dark-4);
+  }
+  
+  [data-mantine-color-scheme='light'] .Table tr th {
+    background-color: var(--table-highlight-on-hover-color, var(--table-hover-color));
+  }
+  
+  [data-mantine-color-scheme='dark'] .table td {
+    background-color: var(--mantine-color-dark-8);
+  }
+  
+  
+  /*
+  
+  th, td {
+      padding: 10px;
+      text-align: center;
+      white-space: nowrap;
+    }
+    
+    th {
+      background-color: var(--mantine-primary-color-filled);; 
+      color: white;
+    }
+    
+    table {
+      border-collapse: collapse;
+      width: 100%;
+    }
+    
+    tbody td {
+      background-color: white;
+    }
+      */
+  
+  .tableContainer {
+    margin-top: 16px;
+    /* Assuming theme.spacing(2) is 16px */
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 1100px;
+    /* height: 350px; */
+    overflow: scroll;
+  }
+  
+  .ATtable {
+    width: 100%;
+    /* max-height: 350px; */
+    overflow: scroll;
+  }
+  
+  [data-mantine-color-scheme='dark'] .stickyHeader {
+    background-color: var(--mantine-color-dark-8);
+  }
+  
+  [data-mantine-color-scheme='dark'] .stickyName {
+    background-color: var(--mantine-color-dark-8);
+  }
+  
+  [data-mantine-color-scheme='dark'] .stickyPresentDays {
+    background-color: var(--mantine-color-dark-8);
+  }
+  
+  .headerCell {
+    font-weight: bold;
+    text-align: center;
+    background-color: var(--mantine-primary-color-filled) !important;
+    /* background: #283655; */
+    color: white;
+    line-height: 0.4;
+    font-family: "DM Sans", sans-serif;
+    white-space: nowrap;
+    border-right: 1px solid #ccc;
+    /* position: sticky; */
+    top: 0;
+    z-index: 1;
+    padding: 0 20px;
+    /* font-size: 0.5rem; */
+  }
+  
+  .nameCell {
+    min-width: 200px;
+    font-weight: bold;
+    background-color: var(--mantine-primary-color-filled) !important;
+    font-family: "DM Sans", sans-serif;
+    color: white;
+    white-space: nowrap;
+    border-right: 1px solid #ccc;
+  }
+  
+  .dayCell {
+    width: 130px;
+    text-align: center;
+    background: #283655;
+    color: white;
+    white-space: nowrap;
+    border-right: 1px solid #ccc;
+  }
+  
+  .cell {
+    text-align: center;
+    cursor: pointer;
+    border-right: 1px solid #ccc;
+  }
+  
+  .statusCell:hover {
+    background-color: rgba(0, 0, 0, 0.04);
+    /* Assuming theme.palette.action.hover is light grey */
+    border-right: 1px solid #ccc;
+  }
+  
+  .popover {
+    padding: 16px;
+    /* Assuming theme.spacing(2) is 16px */
+    background-color: rgba(0, 0, 0, 0.05);
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    /* Assuming theme.shadows[3] */
+  }
+  
+  .stickyHeader {
+    position: sticky;
+    left: 0;
+    font-family: "DM Sans", sans-serif;
+    z-index: 100;
+    background: #f0f0f0;
+    border-right: 1px solid #ccc;
+  }
+  
+  .stickyName {
+    position: sticky;
+    left: 124px;
+    font-family: "DM Sans", sans-serif;
+    z-index: 110;
+    background: #f0f0f0;
+  }
+  
+  .stickyPresentDays {
+    position: sticky;
+    right: 0;
+    z-index: 100;
+    background: #f0f0f0;
+  }
+  
+  .selectIcon {
+    margin-top: 10px;
+    margin-right: 8px;
+    /* Assuming theme.spacing(1) is 8px */
+    color: black;
+  }
+  
+  .selectLabel {
+    margin-right: 8px;
+    /* Assuming theme.spacing(1) is 8px */
+    display: flex;
+    align-items: center;
+    color: black;
+  }
+  
+  .headingIcon {
+    margin-right: 8px;
+    /* Assuming theme.spacing(1) is 8px */
+    color: white;
+  }
+        [data-mantine-color-scheme='dark'] .stickyHeader {
+          background-color: var(--mantine-color-dark-8);
+        }
+        [data-mantine-color-scheme='dark'] .stickyName {
+          background-color: var(--mantine-color-dark-8);
+        }
+        [data-mantine-color-scheme='dark'] .stickyPresentDays {
+          background-color: var(--mantine-color-dark-8);
+        }
+        
+        .headerCell {
+          font-weight: bold;
+          text-align: center;
+          background-color: var(--mantine-primary-color-filled) !important;
+          /* background: #283655; */
+          color: white;
+          line-height: 0.4;
+          font-family: "DM Sans", sans-serif;
+          white-space: nowrap;
+          border-right: 1px solid #ccc;
+          /* position: sticky; */
+          top: 0;
+          z-index: 200 !important;
+          padding: 0 20px;
+          /* font-size: 0.5rem; */
+        }
+        
+        .nameCell {
+          min-width: 200px;
+          font-weight: bold;
+          background-color: var(--mantine-primary-color-filled) !important;
+          font-family: "DM Sans", sans-serif;
+          color: white;
+          white-space: nowrap;
+          border-right: 1px solid #ccc;
+          top: 0;
+          z-index: 200 !important;
+        }
+        
+        .dayCell {
+          width: 130px;
+          position: sticky;
+          left: 0;
+          font-family: "DM Sans", sans-serif;
+          z-index: 10 !important;
+          background: #f0f0f0;
+          border-right: 1px solid #ccc;
+        }
+        
+        .cell {
+          text-align: center;
+          cursor: pointer;
+          border-right: 1px solid #ccc;
+        }
+        
+        .statusCell:hover {
+          background-color: rgba(0, 0, 0, 0.04); /* Assuming theme.palette.action.hover is light grey */
+          border-right: 1px solid #ccc;
+        }
+        
+        .popover {
+          padding: 16px; /* Assuming theme.spacing(2) is 16px */
+          background-color: rgba(0, 0, 0, 0.05);
+          box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1); /* Assuming theme.shadows[3] */
+        }
+        
+        .stickyHeader {
+          position: sticky;
+          left: 0;
+          font-family: "DM Sans", sans-serif;
+          z-index: 100;
+          background: #f0f0f0;
+          border-right: 1px solid #ccc;
+        }
+        
+        .stickyName {
+          position: sticky;
+          left: 124px;
+          font-family: "DM Sans", sans-serif;
+          z-index: 110;
+          background: #f0f0f0;
+        }
+        
+        .stickyPresentDays {
+          position: sticky;
+          right: 0;
+          z-index: 100;
+          background: #f0f0f0;
+        }
+        
+        .selectIcon {
+          margin-top: 10px;
+          margin-right: 8px; /* Assuming theme.spacing(1) is 8px */
+          color: black;
+        }
+        
+        .selectLabel {
+          margin-right: 8px; /* Assuming theme.spacing(1) is 8px */
+          display: flex;
+          align-items: center;
+          color: black;
+        }
+        
+        .headingIcon {
+          margin-right: 8px; /* Assuming theme.spacing(1) is 8px */
+          color: white;
+        }
+        
+    
+  /* MaintenanceTable */
+  
+  
+    .badge-scheduled {
+    background-color: #007bff;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 12px;
+  }
+  
+  .badge-completed {
+    background-color: #28a745;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 12px;
+  }
+  
+  .badge-overdue {
+    background-color: #dc3545;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 12px;
+  }
